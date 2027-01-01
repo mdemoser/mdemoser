@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Creating bugs since 2021<br>📚 I'm currently learning JAVA the King, SQL, CCNA, Bash, Python, Linux, Servers, Cloud.<br>🎯 Goals: a job as Java programmer knowing my ways on DevOps">🎲 Fun fact: I`m a poet, better at coding :)<br>To read is to live.... The profile pic? I'm not trying to look dangerous, just don't want a plain face pic online</p>
+<p align="left">✨ Creating bugs since 2021<br>📚 I'm currently learning JAVA the King, SQL, CCNA, Bash, Python, Linux, Servers, Cloud.<br>🎯 Goals: a job as Java programmer knowing my ways on DevOps">🎲 Fun fact: I`m a poet, better at coding :)<br>To read is to live....</p>
 
 ###
 
